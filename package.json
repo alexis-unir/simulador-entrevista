@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "eval:rosario": "tsx scripts/eval-rosario.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
